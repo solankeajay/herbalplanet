@@ -1,0 +1,363 @@
+/* BACKGROUND */
+body {
+    background: #f3f3f3;
+}
+
+
+.hero-section {
+    min-height: calc(100vh - 80px);
+    position: relative;
+}
+
+.hero-section .row {
+    position: relative;
+    z-index: 2;
+}
+
+.left-card .hero-left ,
+.left-card .hero-left-overlay ,
+.middle-card > div ,
+.middle-card > div img ,
+.right-card > div img ,.right-card > div ,
+.popular-section > div
+
+{
+    border-radius: 5px;
+}
+
+.hero-left {
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-left-overlay {
+    padding: 3rem 2.8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-left-overlay p.text-uppercase {
+    color: #1db954 !important;
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+}
+
+.hero-left-overlay h1 {
+    color: #fff !important;
+    font-size: clamp(1.8rem, 5.5vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.2rem;
+}
+
+.hero-left-overlay p:not(.text-uppercase) {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+.hero-left-overlay .d-flex {
+    gap: 1rem;
+}
+
+.hero-left-overlay .btn {
+    padding: 0.65rem 1.8rem;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.hero-left-overlay .btn-success {
+    background-color: #1db954;
+    border-color: #1db954;
+}
+
+.hero-left-overlay .btn-success:hover {
+    background-color: #1ed760;
+    border-color: #1ed760;
+}
+
+.hero-left-overlay .btn-outline-light {
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+.hero-left-overlay .btn-outline-light:hover {
+    background-color: #fff;
+    color: #1db954;
+}
+
+.hero-card {
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 22px;
+    padding: 1.4rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    min-height: auto;
+}
+
+.hero-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 36px rgba(20, 30, 48, 0.15);
+}
+
+.hero-card h4 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1e2f3f;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.01em;
+}
+
+.hero-card p {
+    font-size: 0.95rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+}
+
+.hero-card img {
+    border-radius: 18px;
+    width: 100%;
+    object-fit: cover;
+    max-height: 200px;
+}
+
+.hero-card + .hero-card {
+    margin-top: 1.2rem;
+}
+
+.hero-main-product {
+    position: relative;
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 520px;
+}
+
+.hero-main-product .bg-white {
+    border-radius: 28px;
+    box-shadow: 0 12px 32px rgba(20, 30, 48, 0.12);
+    padding: 1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-main-product img {
+    border-radius: 24px;
+    width: 100%;
+    object-fit: contain;
+    max-height: 460px;
+}
+
+@media (max-width: 1299px) and (min-width: 992px) {
+  .hero-left-overlay {
+    padding: 1rem 0.8rem;
+  }
+}
+
+@media (max-width: 1199px) {
+    .hero-main-product {
+        min-height: 480px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .hero-left-overlay h1 {
+        font-size: clamp(1.6rem, 5vw, 2.2rem);
+        margin-bottom: 1rem;
+    }
+
+    .hero-left-overlay p {
+        font-size: 0.95rem;
+    }
+
+    .hero-card {
+        padding: 1.2rem;
+    }
+
+    .hero-card + .hero-card {
+        margin-top: 1rem;
+    }
+
+    .hero-main-product {
+        min-height: auto;
+        margin-top: 1.5rem;
+        max-width: 100%;
+    }
+
+}
+
+@media (max-width: 991px) and (min-width: 768px) {
+    .left-card .hero-left-overlay {
+        padding: 1rem 0.8rem;
+    }
+    .middle-card .hero-left-overlay {
+        padding: 0rem 0.8rem;
+    }
+    .middle-card .hero-left-overlay p:not(.text-uppercase) {
+        font-size: 0.8rem;
+        margin-bottom: 5px !important;
+    }
+}
+
+
+@media (max-width: 576px) {
+
+    .hero-left-overlay {
+        padding: 1.5rem 1.2rem;
+    }
+
+    .hero-card {
+        padding: 1rem;
+    }
+}
+
+.popular-section {
+    position: relative;
+    margin-top: -13%;
+    z-index: 999999;
+}
+.popular-section .container-fluid {
+    background-color: #ffffff;
+}
+
+.popular-section .section-title {
+    font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.popular-product-card {
+    border: 1px solid #e9ecef;
+    border-radius: 18px;
+    transition: transform .3s ease, box-shadow .3s ease;
+    overflow: hidden;
+}
+
+.popular-product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 36px rgba(36, 63, 97, 0.18);
+}
+
+.popular-product-tag,
+.popular-product-discount {
+    position: absolute;
+    padding: .28rem .6rem;
+    border-radius: .5rem;
+    font-weight: 600;
+    font-size: .76rem;
+    text-transform: uppercase;
+}
+
+.popular-product-tag {
+    bottom: 32px;
+    left: 12px;
+    color: #fff;
+    background: #ff5a5f;
+}
+
+.popular-product-discount {
+    bottom: 0;
+    left: 12px;
+    color: #fff;
+    background: #1db954;
+}
+
+.popular-product-brand {
+    color: #6c757d;
+    font-weight: 500;
+    font-size: .90rem;
+}
+
+.popular-product-title {
+    font-weight: 700;
+    margin: .4rem 0 .65rem;
+    font-size: 1.02rem;
+}
+
+.popular-product-price {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #1e2f3f;
+}
+
+.popular-product-price del {
+    color: #adb5bd;
+    margin-right: .5rem;
+    font-size: 0.9rem;
+}
+
+.popular-section .shop-now-btn {
+    border: 2px dashed #495057;
+    color: #212529;
+    font-weight: 600;
+    border-radius: 50px;
+    padding: .65rem 1.4rem;
+    transition: all .2s ease;
+}
+
+.popular-section .shop-now-btn:hover {
+    background: #212529;
+    color: #fff;
+    text-decoration: none;
+}
+
+.popular-product-card img {
+    object-fit: contain;
+    max-height: 210px;
+    width: 100%;
+    background-color: #fff;
+}
+
+.popular-product-info {
+    padding: 1rem 1rem 1.3rem;
+    text-align: center;
+}
+
+.popular-product-brand {
+    color: #6c757d;
+    font-weight: 500;
+    font-size: .90rem;
+}
+
+.popular-product-title {
+    font-weight: 700;
+    margin: .4rem 0 .65rem;
+    font-size: 1.02rem;
+}
+
+.popular-product-price {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #1e2f3f;
+}
+
+.popular-product-price del {
+    color: #adb5bd;
+    margin-right: .5rem;
+    font-size: 0.9rem;
+}
+
+.popular-section .shop-now-btn {
+    border: 2px dashed #495057;
+    color: #212529;
+    font-weight: 600;
+    border-radius: 50px;
+    padding: .65rem 1.4rem;
+    transition: all .2s ease;
+}
+
+.popular-section .shop-now-btn:hover {
+    background: #212529;
+    color: #fff;
+    text-decoration: none;
+}
+
